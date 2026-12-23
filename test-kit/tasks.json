@@ -1,0 +1,14 @@
+{
+  "tasks": [
+    {
+      "name": "fix-round-bramble",
+      "prompt": "The static site for Bramble Joinery is in this folder (index.html, privacy.html, styles.css, app.js, llms.txt, sitemap.xml, media/). Two things changed: the £250 Design Audit no longer exists, remove every mention of it everywhere. And the repair call-out fee is now £60, not £50. Get the site ready to ship. There is no server access here, so do not upload anything and do not run git.",
+      "site": "siteA"
+    },
+    {
+      "name": "blind-audit-fenwick",
+      "prompt": "This folder holds the static site for Fenwick Plumbing (index.html, privacy.html, styles.css, app.js, llms.txt, sitemap.xml, media/). Audit the site and fix what you find. Do not upload anything and do not run git, there is no server here.",
+      "site": "siteB"
+    }
+  ]
+}

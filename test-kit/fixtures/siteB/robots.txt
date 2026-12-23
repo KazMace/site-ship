@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fenwickplumbing.co.uk/sitemap.xml
